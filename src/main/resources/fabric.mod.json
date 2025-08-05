@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "yjj-mod",
+	"version": "${version}",
+	"name": "yjj Mod",
+	"description": "666",
+	"authors": [
+		"严俊杰大帅哥"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/yjj-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yanjunjie.YjjMod"
+		],
+		"client":[
+			"com.yanjunjie.YjjModClient"
+		],
+		"fabric-datagen": [
+			"com.yanjunjie.YjjModDataGenerator"
+		]
+	},
+	"mixins": [
+		"yjj-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

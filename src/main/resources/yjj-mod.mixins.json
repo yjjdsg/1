@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.yanjunjie.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "yjjMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
