@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "yanjunjie:item/ICE"
+    "layer0": "yjj-mod:item/ice_cake"
   }
 }

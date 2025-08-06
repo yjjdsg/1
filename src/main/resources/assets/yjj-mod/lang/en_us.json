@@ -1,4 +1,10 @@
 {
   "item.yjj-mod.ice": "Ice",
-  "item.yjj-mod.ice.description": "A block of ice."
+  "item.yjj-mod.ice.description": "A block of ice.",
+  "itemGroup.yjj_group": "yjj group",
+  "block.yjj-mod.ice_block": "Ice Block",
+  "block.yjj-mod.ice_ore": "Ice Ore",
+  "item.yjj-mod.ice_cake": "Ice Cake",
+  "item.yjj-mod.flammable_ice": "Flammable Ice",
+  "item.yjj-mod.prospector": "prospector"
 }

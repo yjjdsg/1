@@ -1,4 +1,10 @@
 {
   "item.yjj-mod.ice": "冰",
-  "item.yjj-mod.ice.description": "一块冰。"
+  "item.yjj-mod.ice.description": "一块冰。",
+  "itemGroup.yjj_group": "yjj 模组",
+  "block.yjj-mod.ice_block": "冰块",
+  "block.yjj-mod.ice_ore": "冰矿",
+  "item.yjj-mod.ice_cake": "冰蛋糕",
+  "item.yjj-mod.flammable_ice": "可燃冰",
+  "item.yjj-mod.prospector": "探矿仪"
 }

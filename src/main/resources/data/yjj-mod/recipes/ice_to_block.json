@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "yjj-mod:ice"
+    }
+  },
+  "result": {
+    "item": "yjj-mod:ice_block"
+  }
+}

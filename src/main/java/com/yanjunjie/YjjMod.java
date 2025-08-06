@@ -1,7 +1,9 @@
 package com.yanjunjie;
 
+import com.yanjunjie.item.yjjitems;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.registry.FuelRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -20,5 +22,6 @@ public class YjjMod implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+		FuelRegistry.INSTANCE.add(yjjitems.flammable_ice,2000);
 	}
 }
