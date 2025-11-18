@@ -1,10 +1,35 @@
 {
-  "item.yjj-mod.ice": "冰",
+  "item.yjj-mod.ice": "冰之以太",
   "item.yjj-mod.ice.description": "一块冰。",
   "itemGroup.yjj_group": "yjj 模组",
   "block.yjj-mod.ice_block": "冰块",
-  "block.yjj-mod.ice_ore": "冰矿",
+  "block.yjj-mod.ice_ore": "暗影之冰",
   "item.yjj-mod.ice_cake": "冰蛋糕",
   "item.yjj-mod.flammable_ice": "可燃冰",
-  "item.yjj-mod.prospector": "探矿仪"
+  "item.yjj-mod.prospector": "探矿仪",
+  "block.yjj-mod.ice_user_block": "极寒之冰",
+  "item.yjj-mod.prospector.tooltip": "它可能会帮助您找到钻石!",
+  "advancements.yjj_mod.sugar_from_beetroot.title": "甜蜜的收获",
+  "advancements.yjj_mod.sugar_from_beetroot.description": "用甜菜根制作出糖",
+
+  "block.yjj-mod.ice_block_stair": "冰块楼梯",
+  "block.yjj-mod.ice_block_slab": "冰块台阶",
+  "block.yjj-mod.ice_block_button": "冰块按钮",
+  "block.yjj-mod.ice_block_pressure_plate": "冰块压力板",
+  "block.yjj-mod.ice_block_fence": "冰块栅栏",
+  "block.yjj-mod.ice_block_fence_gate": "冰块栅栏门",
+  "block.yjj-mod.ice_block_wall": "冰块墙",
+  "block.yjj-mod.ice_block_trapdoor": "冰块活板门",
+  "block.yjj-mod.ice_block_door": "冰块门",
+
+  "item.yjj-mod.ice_pickaxe": "冰镐",
+  "item.yjj-mod.ice_axe": "冰斧",
+  "item.yjj-mod.ice_shovel": "冰铲",
+  "item.yjj-mod.ice_sword": "冰剑",
+  "item.yjj-mod.ice_hoe": "冰锄",
+
+  "item.yjj-mod.ice_head": "冰之头盔",
+  "item.yjj-mod.ice_chestplate": "冰之胸甲",
+  "item.yjj-mod.ice_leggings": "冰之护腿",
+  "item.yjj-mod.ice_boots": "冰之靴子"
 }

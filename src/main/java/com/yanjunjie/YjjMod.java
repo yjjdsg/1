@@ -1,9 +1,17 @@
 package com.yanjunjie;
 
+import com.yanjunjie.entity.custom.modTiger;
+import com.yanjunjie.entity.modEntity;
 import com.yanjunjie.item.yjjitems;
+import com.yanjunjie.screen.modScreenHanders;
+import com.yanjunjie.world.gen.modWorldGen;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.registry.FuelRegistry;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -23,5 +31,11 @@ public class YjjMod implements ModInitializer {
 
 		LOGGER.info("Hello Fabric world!");
 		FuelRegistry.INSTANCE.add(yjjitems.flammable_ice,2000);
+
+		modEntity.registerEntities();
+		FabricDefaultAttributeRegistry.register(modEntity.TIGER, modTiger.createTigerAttributes());
+
+		modScreenHanders.register();
+		modWorldGen.generateModWorldGen();
 	}
 }

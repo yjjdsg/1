@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "yjj-mod:ice"
+    },
+    ".": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    " . "
+  ],
+  "result": {
+    "item": "yjj-mod:ice_sword"
+  },
+  "show_notification": true
+}

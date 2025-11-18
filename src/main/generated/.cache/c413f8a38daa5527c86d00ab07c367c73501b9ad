@@ -1,0 +1,13 @@
+// 1.20	2025-09-04T19:53:42.8414781	yjj Mod/Block Loot Tables
+dc931606bdd7d2b1da58e90a005a29707178b73b data\yjj-mod\loot_tables\blocks\ice_block_slab.json
+82addd0f604e971f8ae1b66afe3ead1d30e3f4c5 data\yjj-mod\loot_tables\blocks\ice_block_stair.json
+1a457a4b8ded1b479b5d904e4c22f6c9cd67f902 data\yjj-mod\loot_tables\blocks\ice_block_trapdoor.json
+1ee32af6e803791123fd033f3b0d75ec04a5f8ec data\yjj-mod\loot_tables\blocks\ice_block_fence.json
+b04e4cd4a6fc6a07d859c00868ed8364acde13c6 data\yjj-mod\loot_tables\blocks\ice_block_fence_gate.json
+194aaab1679258368994cb04638d013ac0d171c5 data\yjj-mod\loot_tables\blocks\ice_block_pressure_plate.json
+7d6b2e40629803d5b9cc5d8d5f2401f250c0f076 data\yjj-mod\loot_tables\blocks\ice_user_block.json
+f651bf8ba9780e45da0f04ae87647656c8d5476d data\yjj-mod\loot_tables\blocks\ice_block_wall.json
+391a446d0024078c01ec91c79f169606c6d2f524 data\yjj-mod\loot_tables\blocks\ice_block_button.json
+551ea96e8f9c593b8cb2f1bc7a2335a368687286 data\yjj-mod\loot_tables\blocks\ice_ore.json
+84b7b9020e657f9219d2412bb8b8943e4ddb546f data\yjj-mod\loot_tables\blocks\ice_block_door.json
+b850b189dc5b9388ba6e17b4f323445b3a142d8d data\yjj-mod\loot_tables\blocks\ice_block.json

@@ -6,5 +6,33 @@
   "block.yjj-mod.ice_ore": "Ice Ore",
   "item.yjj-mod.ice_cake": "Ice Cake",
   "item.yjj-mod.flammable_ice": "Flammable Ice",
-  "item.yjj-mod.prospector": "prospector"
+  "item.yjj-mod.prospector": "prospector",
+  "block.yjj-mod.ice_user_block": "ice frozen block",
+  "item.yjj-mod.prospector.tooltip": "it may help you find diamond!",
+  "advancements.yjj_mod.sugar_from_beetroot.title": "甜蜜的收获",
+  "advancements.yjj_mod.sugar_from_beetroot.description": "用甜菜根制作出糖",
+
+  "block.yjj-mod.ice_block_door": "ice door",
+  "block.yjj-mod.ice_block_stair": "ice stair",
+  "block.yjj-mod.ice_block_slab": "ice slab",
+  "block.yjj-mod.ice_block_button": "ice button",
+  "block.yjj-mod.ice_block_pressure_plate": "ice pressure plate",
+  "block.yjj-mod.ice_block_fence": "ice fence",
+  "block.yjj-mod.ice_block_fence_gate": "ice fence gate",
+  "block.yjj-mod.ice_block_wall": "ice wall",
+  "block.yjj-mod.ice_block_trapdoor": "ice trapdoor",
+  "block.yjj-mod.drying_machine": "烘干机",
+  "block.yjj-mod.drying_machine.tip": "把腐肉烘干成皮革，把冰烘干成冰之以太，emmm,确实没什么用",
+ "item.yjj-mod.icearmor.tooltip": "带上祂，你会拥有神圣的力量，或许还会变帅",
+
+  "item.yjj-mod.ice_pickaxe": "Ice Pickaxe",
+  "item.yjj-mod.ice_axe": "Ice Axe",
+  "item.yjj-mod.ice_shovel": "Ice Shovel",
+  "item.yjj-mod.ice_sword": "Ice Sword",
+  "item.yjj-mod.ice_hoe": "Ice Hoe",
+
+  "item.yjj-mod.ice_head": "ice head",
+  "item.yjj-mod.ice_chestplate": "Ice Chestplate",
+  "item.yjj-mod.ice_leggings": "Ice Leggings",
+  "item.yjj-mod.ice_boots": "Ice Boots"
 }

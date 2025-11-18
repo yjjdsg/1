@@ -1,0 +1,10 @@
+// 1.20	2025-09-04T19:53:42.8364772	yjj Mod/Tags for minecraft:block
+38c35f7ff54fe420428d90b5f397e91b1feed881 data\minecraft\tags\blocks\needs_stone_tool.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data\minecraft\tags\blocks\needs_diamond_tool.json
+58245c175a7aa78142084915feae25d3502b7037 data\minecraft\tags\blocks\needs_iron_tool.json
+d168f4f0e1aac9f3f2a54bd7d30442964d7e4c15 data\minecraft\tags\blocks\mineable\pickaxe.json
+3f43f9d884e9037330da64e4f362cfae4016b65f data\minecraft\tags\blocks\walls.json
+34505f34fe56c72458ba627a18f02cd4a6a1f1e9 data\yjj-mod\tags\blocks\prospector.json
+5b6c04098c3a4b55ce656e75121830d1f3bc5872 data\minecraft\tags\blocks\fences.json
+da42360c7e8f0356a994a84dda327cb0833457f6 data\minecraft\tags\blocks\fence_gates.json
+8a23702b05296c8af5014d6aa6e9265ded85c7d9 data\fabric\tags\blocks\needs_tool_level_4.json

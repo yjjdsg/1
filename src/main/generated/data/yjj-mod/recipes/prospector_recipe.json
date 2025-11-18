@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "yjj-mod:ice"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "item": "yjj-mod:prospector"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "yjj-mod:block/ice_block_door_bottom",
+    "top": "yjj-mod:block/ice_block_door_top"
+  }
+}
